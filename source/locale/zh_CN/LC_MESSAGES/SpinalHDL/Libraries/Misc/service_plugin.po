@@ -5,18 +5,17 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version:  SpinalHDL\n"
+"Project-Id-Version: SpinalHDL\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-10 17:27+0000\n"
 "PO-Revision-Date: 2024-01-23 07:01+0000\n"
 "Last-Translator: tsy0123 <675526215@qq.com>\n"
+"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/spinaldoc-rtd/spinalhdllibrariesmiscservice_plugin/zh_Hans/>\n"
 "Language: zh_CN\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects"
-"/spinaldoc-rtd/spinalhdllibrariesmiscservice_plugin/zh_Hans/>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:5
@@ -29,40 +28,39 @@ msgstr "简介"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:10
 msgid ""
-"For some design, instead of implementing your Component's hardware "
-"directly in it, you may instead want to compose its hardware by using "
-"some sorts of Plugins. This can provide a few key features :"
+"For some design, instead of implementing your Component's hardware directly "
+"in it, you may instead want to compose its hardware by using some sorts of "
+"Plugins. This can provide a few key features :"
 msgstr "对于某些设计，您可能希望通过使用某种插件来组合组件的硬件，而不是直接在组件中实现硬件。这可以提供一些关键特性："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:14
 msgid ""
-"You can extend the features of your component by adding new plugins in "
-"its parameters. For instance adding Floating point support in a CPU."
+"You can extend the features of your component by adding new plugins in its "
+"parameters. For instance adding Floating point support in a CPU."
 msgstr "您可以通过在组件的参数中添加新的插件来扩展组件的功能。例如，在CPU中添加浮点支持。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:16
 msgid ""
-"You can swap various implementations of the same functionality just by "
-"using another set of plugins. For instance one implementation of a CPU "
-"multiplier may fit well on some FPGA, while others may fit well on ASIC."
-msgstr "您可以通过使用另一组插件来轻松切换相同功能的各种实现。例如，某个CPU乘法器的实现可能在某些FPGA上表现良好，而其他实现可能在ASIC上表现良好。"
+"You can swap various implementations of the same functionality just by using"
+" another set of plugins. For instance one implementation of a CPU multiplier"
+" may fit well on some FPGA, while others may fit well on ASIC."
+msgstr ""
+"您可以通过使用另一组插件来轻松切换相同功能的各种实现。例如，某个CPU乘法器的实现可能在某些FPGA上表现良好，而其他实现可能在ASIC上表现良好。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:19
-#, fuzzy
 msgid ""
 "It avoid the very very very large hand written toplevel syndrome where "
-"everything has to be connected manually. Instead plugins can discover "
-"their neighborhood by looking/using the software interface of other "
-"plugins."
-msgstr "它避免了非常非常庞大的手写顶层结构，其中一切都必须手动连接的情况。相反，插件可以通过查看/使用其他插件的软件接口来发现它们的关联关系。"
+"everything has to be connected manually. Instead plugins can discover their "
+"neighborhood by looking/using the software interface of other plugins."
+msgstr ""
+"它避免了非常非常庞大的手写顶层结构综合症——即所有东西都必须手动连接的情况。相反，插件可以通过查看/使用其他插件的软件接口来发现它们周边的邻居。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:23
-#, fuzzy
 msgid ""
-"VexRiscv and NaxRiscv are projects that use their own implementation of "
-"this concept. Their are CPUs which have a mostly empty toplevel, and "
-"their hardware parts are injected using plugins. For instance :"
-msgstr "VexRiscv和NaxRiscv项目就是这方面的例子。它们是具有大部分是空白的顶层的CPU，其硬件部分通过插件注入。例如："
+"VexRiscv and NaxRiscv are projects that use their own implementation of this"
+" concept. Their are CPUs which have a mostly empty toplevel, and their "
+"hardware parts are injected using plugins. For instance :"
+msgstr "VexRiscv 和 NaxRiscv 是使用了它们各自对这一概念实现的项目。它们是顶层基本为空的 CPU，其硬件部分通过插件注入。例如："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:27
 msgid "PcPlugin"
@@ -89,31 +87,29 @@ msgid "..."
 msgstr "..."
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:34
-#, fuzzy
 msgid ""
-"And those plugins will then negotiate/propagate/interconnect to each "
-"others via their pool of services."
-msgstr "这些插件将通过他们的服务池进行协调/传递/互连。"
+"And those plugins will then negotiate/propagate/interconnect to each others "
+"via their pool of services."
+msgstr "这些插件随后会通过它们的服务池相互协商/传递/互连。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:37
-#, fuzzy
 msgid ""
 "While VexRiscv use a strict synchronous 2 phase system (setup/build "
 "callback), NaxRiscv uses a more flexible approach which uses the "
-":ref:`spinal.core.fiber API <fiber>` to fork elaboration threads which "
-"can interlock each others in order to ensure a workable elaboration "
-"ordering."
+":ref:`spinal.core.fiber API <fiber>` to fork elaboration threads which can "
+"interlock each others in order to ensure a workable elaboration ordering."
 msgstr ""
-"虽然VexRiscv使用严格的同步二阶段系统（设置(setup)/构建(build)回调(callback)），但NaxRiscv采用了一种更灵活的方法，使用spinal.core.fiber"
-" API来分叉实例化线程，这些线程可以联锁，以确保可行的实例化顺序。"
+"虽然 VexRiscv 使用严格的同步二阶段系统（设置(setup)/构建(build)回调(callback)），但 NaxRiscv "
+"采用了一种更灵活的方法，使用 :ref:`spinal.core.fiber API <fiber>` "
+"来分叉实例化线程，这些线程可以相互联锁，以确保可行的实例化顺序。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:42
-#, fuzzy
 msgid ""
-"The ``spinal.lib.misc.plugin`` API provide a NaxRiscv like system to "
-"define composable components using plugins. It is used for example in "
-"VexiiRiscv."
-msgstr "插件API(Plugin API)提供了一个类似NaxRiscv的系统来定义使用插件的可组合组件。"
+"The ``spinal.lib.misc.plugin`` API provide a NaxRiscv like system to define "
+"composable components using plugins. It is used for example in VexiiRiscv."
+msgstr ""
+"``spinal.lib.misc.plugin`` API 提供了一个类似 NaxRiscv 的系统，用于定义使用插件的可组合组件。例如 "
+"VexiiRiscv 中就使用了它。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:46
 msgid "Execution order"
@@ -124,70 +120,67 @@ msgid "The main idea is that you have multiple 2 executions phases :"
 msgstr "主要思想是您有多个2执行环节："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:50
-#, fuzzy
 msgid ""
-"Setup phase, in which plugins can lock/retain each others. The idea is "
-"not to start negotiation / elaboration yet."
-msgstr "设置(Setup)环节，在此环节插件可以联锁/保留。其目的并非开始协调/实例化。"
+"Setup phase, in which plugins can lock/retain each others. The idea is not "
+"to start negotiation / elaboration yet."
+msgstr "设置(Setup)阶段，在此阶段插件可以相互联锁/保留。其目的并非开始协商/实例化。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:52
-#, fuzzy
 msgid "Build phase, in which plugins can negotiation / elaboration hardware."
-msgstr "构建(Build)环节，在此环节插件可以协调/实例化硬件。"
+msgstr "构建(Build)阶段，在此阶段插件可以协商/实例化硬件。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:54
-#, fuzzy
 msgid ""
 "The build phase will not start before all ``FiberPlugin`` are done with "
 "their setup phase."
-msgstr "构建环节将不会在所有FiberPlugin完成其设置环节前启动。"
+msgstr "构建阶段将不会在所有 ``FiberPlugin`` 完成其设置阶段之前启动。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:74
 msgid "Simple example"
 msgstr "简单示例"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:76
-#, fuzzy
 msgid ""
 "Here is a simple dummy example with a ``SubComponent`` which will be "
 "composed using 2 plugins :"
-msgstr "这是一个简单的虚设示例，其中包含一个将使用两个插件组合的SubComponent："
+msgstr "这是一个简单的虚拟示例，其中包含一个将使用 2 个插件组合而成的 ``SubComponent``："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:118
 msgid "Such TopLevel would generate the following Verilog code :"
 msgstr "该TopLevel会生成以下Verilog代码："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:148
-#, fuzzy
 msgid ""
 "Note each ``during build`` fork an elaboration thread, the "
 "``DriverPlugin.logic`` thread execution will be blocked on the \"sp\" "
 "evaluation until the ``StatePlugin.logic`` execution is done."
-msgstr "请注意，每次在“构建期间”分叉一个实例化线程时，DriverPlugin.logic线程的执行将在“sp”评估上被阻塞，直到StatePlugin.logic执行完成。"
+msgstr ""
+"请注意，每次 ``during build`` 都会分叉一个实例化线程，``DriverPlugin.logic`` 线程的执行将会在 “sp” "
+"求值上被阻塞，直到 ``StatePlugin.logic`` 执行完成。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:153
 msgid "Interlocking / Ordering"
 msgstr "联锁/排序"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:155
-#, fuzzy
 msgid ""
-"Plugins can interlock each others using ``Retainer`` instances. Each "
-"plugin instance has a built in lock which can be controlled using "
+"Plugins can interlock each others using ``Retainer`` instances. Each plugin "
+"instance has a built in lock which can be controlled using "
 "``retain``/``release`` functions."
-msgstr "插件可以通过Retainer实例相互联锁。每个插件实例都有一个内置锁，可以通过retain/release函数进行控制。"
+msgstr ""
+"插件可以通过 ``Retainer`` 实例相互联锁。每个插件实例都有一个内置锁，可以使用 ``retain``/``release`` 函数进行控制。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:158
-#, fuzzy
 msgid ""
-"Here is an example based on the above `Simple example` but that time, the"
-" ``DriverPlugin`` will increment ``the StatePlugin.logic.signal`` by an "
+"Here is an example based on the above `Simple example` but that time, the "
+"``DriverPlugin`` will increment ``the StatePlugin.logic.signal`` by an "
 "amount set by other plugins (``SetupPlugin`` in our case). And to ensure "
 "that the ``DriverPlugin`` doesn't generate the hardware too early, the "
 "``SetupPlugin`` uses the ``DriverPlugin.retain``/``release`` functions."
 msgstr ""
-"这是一个基于上面的 `简单示例` "
-"的例子，但这次，DriverPlugin将通过由其他插件（在我们的例子中是SetupPlugin）设置的数量对StatePlugin.logic.signal递增。为了确保DriverPlugin不会过早生成硬件，SetupPlugin使用DriverPlugin.retain/release函数。"
+"这是一个基于上面 `简单示例` 的例子，但这次 ``DriverPlugin`` 会将 ``StatePlugin.logic.signal`` "
+"递增一个由其他插件（在我们的例子中是 ``SetupPlugin``）设置的数值。为了确保 ``DriverPlugin`` "
+"不会过早生成硬件，``SetupPlugin`` 使用了 ``DriverPlugin.retain``/``release`` 函数。"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:228
 msgid "Here is the generated verilog"
@@ -195,21 +188,21 @@ msgstr "这是生成的verilog"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:258
 msgid ""
-"Clearly, those examples are overkilled for what they do, the idea in "
-"general is more about :"
+"Clearly, those examples are overkilled for what they do, the idea in general"
+" is more about :"
 msgstr "显然，这些示例对于它们的功能来说有些过度，总体上的思路更多地是："
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:260
-#, fuzzy
 msgid "Negotiate / create interfaces between plugins (ex jump / flush ports)"
-msgstr "协调/创建插件之间的接口（例如跳转(jump)/刷新(flush)端口）"
+msgstr "协商/创建插件之间的接口（例如跳转(jump)/刷新(flush)端口）"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:261
 msgid "Schedule the elaboration (ex decode / dispatch specification)"
 msgstr "安排实例化（例如解码/调度规范）"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:262
-msgid "Provide a distributed framework which can scale up (minimal hardcoding)"
+msgid ""
+"Provide a distributed framework which can scale up (minimal hardcoding)"
 msgstr "提供一个可扩展的分布式框架（最小硬编码）"
 
 #: ../../SpinalHDL/Libraries/Misc/service_plugin.rst:264
@@ -218,4 +211,5 @@ msgid ""
 "<https://spinalhdl.github.io/VexiiRiscv-"
 "RTD/master/VexiiRiscv/Framework/index.html#plugin-fiber-retainer>`_."
 msgstr ""
-
+"更多信息可以在 `VexiiRiscv 的文档 <https://spinalhdl.github.io/VexiiRiscv-"
+"RTD/master/VexiiRiscv/Framework/index.html#plugin-fiber-retainer>`_ 中找到。"

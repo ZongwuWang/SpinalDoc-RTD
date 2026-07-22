@@ -1,0 +1,61 @@
+#!/bin/bash
+#
+# sphinx-build wrapper for SpinalDoc-RTD.
+#
+# It does two things the bare ``sphinx-build`` does not:
+#
+#   1. Prefers the project virtualenv (``.venv/bin/sphinx-build``) when it
+#      exists, so the pinned sphinx 5.3.0 + sphinx-multiversion stack is used
+#      regardless of what ``sphinx-build`` on $PATH points at.  Falls back to
+#      whatever ``sphinx-build`` is on $PATH otherwise.
+#
+#   2. On macOS, exports DYLD_LIBRARY_PATH pointing at Homebrew's libxcb/cairo
+#      so the wavedrom -> cairosvg -> cairocffi -> xcffib stack can dlopen its
+#      native libraries.  Homebrew installs them outside the default dyld search
+#      path, and a SIP-protected /usr/bin/make strips DYLD_* from the restricted
+#      shell it uses to run recipes -- so setting DYLD from the Makefile itself
+#      does not reach sphinx.  This wrapper runs as a regular (non-restricted)
+#      script, sets the variable itself, then execs sphinx, which is enough for
+#      the (also non-restricted) venv python to honour it.
+#
+#      Requires Homebrew's libxcb (and cairo, pulled in transitively):
+#          brew install libxcb
+#
+#      No-op on Linux and on macOS when Homebrew / the libs are absent.
+#
+set -e
+
+HERE="$(cd "$(dirname "$0")" && pwd)"
+ROOT="$(cd "$HERE/.." && pwd)"
+
+if [ -x "$ROOT/.venv/bin/sphinx-build" ]; then
+    REAL="$ROOT/.venv/bin/sphinx-build"
+else
+    REAL="$(command -v sphinx-build)" || {
+        echo "sphinx-build not found: create a venv (python3 -m venv .venv && pip install -r requirements.txt) or install sphinx" >&2
+        exit 127
+    }
+fi
+
+if [ "$(uname -s)" = "Darwin" ]; then
+    BP="$(brew --prefix 2>/dev/null || true)"
+    if [ -n "$BP" ]; then
+        dirs=""
+        for d in "$BP/lib" "$BP/opt/libxcb/lib" "$BP/opt/cairo/lib"; do
+            if [ -d "$d" ]; then
+                dirs="$dirs:$d"
+            fi
+        done
+        if [ -n "$dirs" ]; then
+            # Strip the leading ':' from the loop above.
+            dirs="${dirs#:}"
+            if [ -n "${DYLD_LIBRARY_PATH:-}" ]; then
+                export DYLD_LIBRARY_PATH="$dirs:$DYLD_LIBRARY_PATH"
+            else
+                export DYLD_LIBRARY_PATH="$dirs"
+            fi
+        fi
+    fi
+fi
+
+exec "$REAL" "$@"

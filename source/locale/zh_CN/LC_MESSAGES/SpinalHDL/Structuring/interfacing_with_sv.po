@@ -3,14 +3,13 @@
 # This file is distributed under the same license as the SpinalHDL package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: SpinalHDL \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-26 09:55+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"PO-Revision-Date: 2026-07-21 00:00+0000\n"
+"Last-Translator: SpinalHDL contributors\n"
 "Language: zh_CN\n"
 "Language-Team: zh_CN <LL@li.org>\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -21,11 +20,11 @@ msgstr ""
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:4
 msgid "Interfacing with System Verilog"
-msgstr ""
+msgstr "与 System Verilog 交互"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:7
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:9
 msgid ""
@@ -35,58 +34,66 @@ msgid ""
 " when generating System Verilog and enabling the ``svInterface`` option "
 "in ``SpinalConfig``, this type will be generated as an ``Interface``."
 msgstr ""
+"``Interface`` 类型专门针对 System Verilog 设计。该类型继承自 ``Bundle``。在"
+"生成 Verilog 或 VHDL 时，该类型的行为与 ``Bundle`` 完全相同。但是，在生成 "
+"System Verilog 并在 ``SpinalConfig`` 中启用 ``svInterface`` 选项时，该类型将"
+"被生成为一个 ``Interface``。"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:15
 msgid "This type is still an experimental feature."
-msgstr ""
+msgstr "该类型目前仍是一个实验性功能。"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:18
 msgid "Declaration"
-msgstr ""
+msgstr "声明"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:20
 msgid "The syntax to declare a ``Interface`` is as follows:"
-msgstr ""
+msgstr "声明一个 ``Interface`` 的语法如下："
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:30
 msgid "For example, a ``Interface`` holding a color could be defined as:"
-msgstr ""
+msgstr "例如，可以如下定义一个包含颜色信息的 ``Interface``："
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:39
 msgid "modport"
-msgstr ""
+msgstr "modport"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:41
 msgid ""
 "``modport`` can be implemented through add annotations above functions, "
 "with the function name serving as the modport name."
 msgstr ""
+"``modport`` 可以通过在函数上方添加注解来实现，其中函数名将作为 modport 的名"
+"称。"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:60
 msgid "with ``IMasterSlave``："
-msgstr ""
+msgstr "与 ``IMasterSlave`` 一起使用："
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:79
 msgid "Parameter"
-msgstr ""
+msgstr "参数"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:118
 msgid "This will generate system verilog code as below:"
-msgstr ""
+msgstr "这将生成如下的 System Verilog 代码："
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:169
 msgid "Definition Name"
-msgstr ""
+msgstr "定义名称"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:171
 msgid ""
 "You can use ``setDefinitionName`` to set the definition name. But "
 "remember to use it before any clone of this interface."
 msgstr ""
+"你可以使用 ``setDefinitionName`` 来设置定义名称。但请记住，必须在该接口的任"
+"何克隆操作之前使用它。"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:175
 msgid "Not Interface"
-msgstr ""
+msgstr "非 Interface"
 
 #: ../../SpinalHDL/Structuring/interfacing_with_sv.rst:177
 msgid ""
@@ -97,4 +104,7 @@ msgid ""
 "nested interfaces and you only want to expand the outermost layer, you "
 "can use ``mySignal.notSVIFthisLevel()``."
 msgstr ""
-
+"如果你在多处使用了某个接口，而在其中某一处 ``mySignal`` 你希望将其展平，而不"
+"是生成为一个接口，可以通过调用 ``mySignal.notSVIF()`` 来完全展平该信号。如"
+"果该信号包含嵌套的接口，而你只想展开最外层，则可以使用 "
+"``mySignal.notSVIFthisLevel()``。"

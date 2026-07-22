@@ -17,3 +17,4 @@ examples/project
 .bsp
 .sphinx_matcher.json
 
+.DS_Store

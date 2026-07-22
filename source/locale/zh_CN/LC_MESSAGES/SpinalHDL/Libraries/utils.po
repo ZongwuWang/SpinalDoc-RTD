@@ -1,25 +1,17 @@
-
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-"
-"Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-"
-"Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN "
-"<LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23"
-"+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME "
-"<EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
+"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN <LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
 "POT-Creation-Date: 2026-04-04 18:50+0000\n"
 "PO-Revision-Date: 2024-04-26 06:37+0000\n"
 "Last-Translator: Readon <xydarcher@qq.com>\n"
+"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/spinaldoc-rtd/spinalhdllibrariesutils/zh_Hans/>\n"
 "Language: zh_CN\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects"
-"/spinaldoc-rtd/spinalhdllibrariesutils/zh_Hans/>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../SpinalHDL/Libraries/utils.rst:5
@@ -200,9 +192,9 @@ msgstr "它从 ``ohPriority`` 位置开始访问 ``requests`` 。"
 
 #: ../../SpinalHDL/Libraries/utils.rst
 msgid ""
-"For example if ``requests`` is \"1001\" and ``ohPriority`` is \"0010\", "
-"the ``roundRobin`` function will start looking in `requests` from its "
-"second bit and will return \"1000\"."
+"For example if ``requests`` is \"1001\" and ``ohPriority`` is \"0010\", the "
+"``roundRobin`` function will start looking in `requests` from its second bit"
+" and will return \"1000\"."
 msgstr ""
 "例如，如果 ``requests`` 为“1001”且 ``ohPriority`` 为“0010”，则 ``roundRobin`` "
 "函数将从第二位开始访问 `requests` 并返回“1000”。"
@@ -221,8 +213,7 @@ msgstr "inputs : Iterable[T]"
 
 #: ../../SpinalHDL/Libraries/utils.rst:65
 msgid ""
-"Returns the muxed ``T`` from the ``inputs`` based on the ``oneHot`` "
-"vector."
+"Returns the muxed ``T`` from the ``inputs`` based on the ``oneHot`` vector."
 msgstr "根据 ``oneHot`` 向量从 ``inputs`` 中返回多路复用的 ``T`` 。"
 
 #: ../../SpinalHDL/Libraries/utils.rst
@@ -315,8 +306,8 @@ msgstr "BufferCC(input : T)"
 
 #: ../../SpinalHDL/Libraries/utils.rst:111
 msgid ""
-"Return the input signal synchronized with the current clock domain by "
-"using 2 flip-flops"
+"Return the input signal synchronized with the current clock domain by using "
+"2 flip-flops"
 msgstr "返回利用两个触发器将输入信号同步到当前时钟域后的新信号"
 
 #: ../../SpinalHDL/Libraries/utils.rst:115
@@ -366,14 +357,12 @@ msgid "Starts at zero and ends at ``(1 << bitCount) - 1``"
 msgstr "从0开始到 ``(1 << bitCount) - 1`` 结束"
 
 #: ../../SpinalHDL/Libraries/utils.rst:133
-#, fuzzy
 msgid "``Counter(time: TimeNumber[, inc : Bool])``"
-msgstr "``Counter(range : Range[, inc : Bool])``"
+msgstr "``Counter(time: TimeNumber[, inc : Bool])``"
 
 #: ../../SpinalHDL/Libraries/utils.rst:134
-#, fuzzy
 msgid "Starts at zero and ends after ``time`` clocks"
-msgstr "从 0 开始，到 ``stateCount - 1`` 结束"
+msgstr "从 0 开始，在 ``time`` 个时钟后结束"
 
 #: ../../SpinalHDL/Libraries/utils.rst:136
 msgid "A counter can be controlled by methods, and signals can be read:"
@@ -381,8 +370,8 @@ msgstr "计数器可以通过方法控制，并且可以连线可以被读取：
 
 #: ../../SpinalHDL/Libraries/utils.rst:152
 msgid ""
-"When a ``Counter`` overflows (reached end value), it restarts the next "
-"cycle to its start value."
+"When a ``Counter`` overflows (reached end value), it restarts the next cycle"
+" to its start value."
 msgstr "当 ``Counter`` 溢出（达到最终值）时，它会重新启动下一个周期并设置为起始值。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:155
@@ -393,14 +382,16 @@ msgstr "目前仅支持向上计数器。"
 msgid ""
 "``CounterFreeRun`` builds an always running counter: "
 "``CounterFreeRun(stateCount: BigInt)``."
-msgstr "``CounterFreeRun`` 构建一个始终运行的计数器： ``CounterFreeRun(stateCount: BigInt)`` 。"
+msgstr ""
+"``CounterFreeRun`` 构建一个始终运行的计数器： ``CounterFreeRun(stateCount: BigInt)`` 。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:160
 msgid "Timeout"
 msgstr "超时"
 
 #: ../../SpinalHDL/Libraries/utils.rst:162
-msgid "The Timeout tool can be used to easily instantiate an hardware timeout."
+msgid ""
+"The Timeout tool can be used to easily instantiate an hardware timeout."
 msgstr "超时工具可用于方便地实例化一个硬件超时。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:170
@@ -525,97 +516,101 @@ msgstr "防止亚稳态所需的寄存器级数（默认为2）"
 
 #: ../../SpinalHDL/Libraries/utils.rst:224
 msgid ""
-"There is also an ``ResetCtrl.asyncAssertSyncDeassertDrive`` version of "
-"tool which directly assign the ``clockDomain`` reset with the filtered "
-"value."
+"There is also an ``ResetCtrl.asyncAssertSyncDeassertDrive`` version of tool "
+"which directly assign the ``clockDomain`` reset with the filtered value."
 msgstr ""
 "另外还有一个 ``ResetCtrl.asyncAssertSyncDeassertDrive`` 版本的工具，它直接使用新构造的复位信号作为 "
 "``clockDomain`` 这个时钟域的复位。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:227
 msgid "Logic simplification utilities"
-msgstr ""
+msgstr "逻辑简化工具"
 
 #: ../../SpinalHDL/Libraries/utils.rst:229
 #, python-format
 msgid ""
-"`DecodingSpec` with `Masked` provide a minimal Boolean simplification and"
-" decode-table utility using the `Quine–McCluskey algorithm "
+"`DecodingSpec` with `Masked` provide a minimal Boolean simplification and "
+"decode-table utility using the `Quine–McCluskey algorithm "
 "<https://en.wikipedia.org/wiki/Quine%E2%80%93McCluskey_algorithm>`_."
 msgstr ""
+"`DecodingSpec` 与 `Masked` 提供了一个最小化的布尔简化与译码表工具，使用 `Quine–McCluskey 算法 "
+"<https://en.wikipedia.org/wiki/Quine%E2%80%93McCluskey_algorithm>`_。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:232
 msgid ""
-"Provides masked pattern matching, Quine–McCluskey style logic reduction, "
-"and a high-level decode-table builder."
-msgstr ""
+"Provides masked pattern matching, Quine–McCluskey style logic reduction, and"
+" a high-level decode-table builder."
+msgstr "提供掩码模式匹配、Quine–McCluskey 风格的逻辑化简，以及一个高层译码表构建器。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:236
 msgid "`Masked`"
-msgstr ""
+msgstr "`Masked`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:238
 msgid ""
 "Represents a bit pattern with care (significant) and don't-care bits. - "
-"`value` = bit values - `care` = which bits must match (1 = match, 0 = "
-"don't care)"
+"`value` = bit values - `care` = which bits must match (1 = match, 0 = don't "
+"care)"
 msgstr ""
+"表示一个包含关心（有效）位和不关心位的位模式。- `value` = 位值 - `care` = 哪些位需要匹配（1 = 匹配，0 = 不关心）"
 
 #: ../../SpinalHDL/Libraries/utils.rst:242
 #: ../../SpinalHDL/Libraries/utils.rst:272
 msgid "Example:"
-msgstr ""
+msgstr "示例："
 
 #: ../../SpinalHDL/Libraries/utils.rst:250
 msgid "e.g RISC-V instructions:"
-msgstr ""
+msgstr "例如 RISC-V 指令："
 
 #: ../../SpinalHDL/Libraries/utils.rst:257
 msgid "Used to define instruction encodings for decode tables."
-msgstr ""
+msgstr "用于为译码表定义指令编码。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:260
 msgid "`DecodingSpec`"
-msgstr ""
+msgstr "`DecodingSpec`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:262
 msgid "High-level builder for decode tables using `Masked` patterns."
-msgstr ""
+msgstr "使用 `Masked` 模式的高层译码表构建器。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:268
 msgid "Methods:"
-msgstr ""
+msgstr "方法："
 
 #: ../../SpinalHDL/Libraries/utils.rst:265
 msgid "`addNeeds(key : Masked, value : Masked)`"
-msgstr ""
+msgstr "`addNeeds(key : Masked, value : Masked)`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:266
 msgid "`addNeeds(keys : Seq[Masked], value : Masked)`"
-msgstr ""
+msgstr "`addNeeds(keys : Seq[Masked], value : Masked)`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:267
 msgid "`build(sel, coverAll)`"
-msgstr ""
+msgstr "`build(sel, coverAll)`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:268
 msgid "`setDefault(value : Masked)`"
-msgstr ""
+msgstr "`setDefault(value : Masked)`"
 
 #: ../../SpinalHDL/Libraries/utils.rst:270
 msgid "This generate simplified decode logic."
-msgstr ""
+msgstr "这将生成化简后的译码逻辑。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:281
 msgid "Generates minimized combinational decode logic."
-msgstr ""
+msgstr "生成最小化的组合译码逻辑。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:283
 msgid ""
-"The practical use is to define bit patterns as `Masked` and feed them "
-"into `DecodingSpec` to build compact decode logic (e.g., RISC-V). The "
-"output hardware is then minimized (fewer LUTs / simpler gates)."
+"The practical use is to define bit patterns as `Masked` and feed them into "
+"`DecodingSpec` to build compact decode logic (e.g., RISC-V). The output "
+"hardware is then minimized (fewer LUTs / simpler gates)."
 msgstr ""
+"实际用法是将位模式定义为 `Masked`，并将其送入 `DecodingSpec` 以构建紧凑的译码逻辑（例如 "
+"RISC-V）。由此生成的硬件会被最小化（更少的 LUT / 更简单的门电路）。"
 
 #: ../../SpinalHDL/Libraries/utils.rst:289
 msgid "Special utilities"
@@ -627,8 +622,7 @@ msgstr "LatencyAnalysis(paths : Node*)"
 
 #: ../../SpinalHDL/Libraries/utils.rst
 msgid ""
-"Return the shortest path, in terms of cycles, that travel through all "
-"nodes,"
+"Return the shortest path, in terms of cycles, that travel through all nodes,"
 msgstr "以周期为单位返回经过所有节点的最短路径，"
 
 #: ../../SpinalHDL/Libraries/utils.rst
@@ -643,4 +637,3 @@ msgstr "从第一个节点到最后一个节点"
 
 #~ msgid "Instanciation syntax"
 #~ msgstr "实例化语法"
-

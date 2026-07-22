@@ -1,25 +1,17 @@
-
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-"
-"Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-"
-"Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN "
-"<LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23"
-"+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME "
-"<EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
+"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN <LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
 "POT-Creation-Date: 2026-06-26 09:55+0000\n"
 "PO-Revision-Date: 2023-12-24 15:38+0000\n"
 "Last-Translator: Readon <xydarcher@qq.com>\n"
+"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/spinaldoc-rtd/spinalhdlstructuringindex/zh_Hans/>\n"
 "Language: zh_CN\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects"
-"/spinaldoc-rtd/spinalhdlstructuringindex/zh_Hans/>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../SpinalHDL/Structuring/index.rst:3
@@ -48,9 +40,8 @@ msgstr "现有 VHDL 和 Verilog IP 的实例化"
 
 #: ../../SpinalHDL/Structuring/index.rst:11
 msgid "interfacing with System Verilog"
-msgstr ""
+msgstr "与 System Verilog 交互"
 
 #: ../../SpinalHDL/Structuring/index.rst:12
 msgid "how names are assigned in SpinalHDL, and how naming can be influenced"
 msgstr "SpinalHDL 中如何为信号等分配名称，以及如何影响命名"
-

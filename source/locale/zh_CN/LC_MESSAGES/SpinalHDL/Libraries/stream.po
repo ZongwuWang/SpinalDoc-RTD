@@ -1,25 +1,17 @@
-
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-"
-"Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-"
-"Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN "
-"<LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23"
-"+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME "
-"<EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
+"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN <LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
 "POT-Creation-Date: 2026-05-29 10:08+0000\n"
 "PO-Revision-Date: 2026-02-11 22:17+0800\n"
 "Last-Translator: CatalpaEel\n"
+"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/spinaldoc-rtd/spinalhdllibrariesstream/zh_Hans/>\n"
 "Language: zh_CN\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects"
-"/spinaldoc-rtd/spinalhdllibrariesstream/zh_Hans/>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../SpinalHDL/Libraries/stream.rst:7
@@ -136,8 +128,8 @@ msgstr "这里有一些在SpinalHDL中的用法示例："
 
 #: ../../SpinalHDL/Libraries/stream.rst:70
 msgid ""
-"Each slave can or can't allow the payload to change when valid is high "
-"and ready is low. For examples:"
+"Each slave can or can't allow the payload to change when valid is high and "
+"ready is low. For examples:"
 msgstr "当valid为高且ready为低时，每个从端都可以控制是否允许有效负载变化。例如："
 
 #: ../../SpinalHDL/Libraries/stream.rst:73
@@ -148,9 +140,9 @@ msgstr "没有锁逻辑的优先级仲裁器可以从一个输入切换到另一
 
 #: ../../SpinalHDL/Libraries/stream.rst:74
 msgid ""
-"An UART controller could directly use the write port to drive UART pins "
-"and only consume the transaction at the end of the transmission. Be "
-"careful with that."
+"An UART controller could directly use the write port to drive UART pins and "
+"only consume the transaction at the end of the transmission. Be careful with"
+" that."
 msgstr "UART控制器可以直接使用写端口驱动UART引脚，并且只在传输结束时完成数据交换。对此需要注意。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:78
@@ -158,7 +150,8 @@ msgid "Semantics"
 msgstr "语义"
 
 #: ../../SpinalHDL/Libraries/stream.rst:80
-msgid "When manually reading/driving the signals of a Stream keep in mind that:"
+msgid ""
+"When manually reading/driving the signals of a Stream keep in mind that:"
 msgstr "当手动读取/驱动反压流的信号时，请记住："
 
 #: ../../SpinalHDL/Libraries/stream.rst:82
@@ -167,8 +160,8 @@ msgid ""
 "payload was acknowledged. This means ``valid`` can only toggle to 0 the "
 "cycle after a the slave did a read by asserting ``ready``."
 msgstr ""
-"当 ``valid`` 被置为有效后，它只有在当前负载被使用后才能被置为无效。这意味着 ``valid`` 只能在从端通过置高 ``ready``"
-" 完成一次读取后的下一个周期，才可以切换到0。"
+"当 ``valid`` 被置为有效后，它只有在当前负载被使用后才能被置为无效。这意味着 ``valid`` 只能在从端通过置高 ``ready`` "
+"完成一次读取后的下一个周期，才可以切换到0。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:83
 msgid "In contrast to that ``ready`` may change at any time."
@@ -182,8 +175,8 @@ msgstr "传输仅在 ``valid`` 和 ``ready`` 均已置高的周期内进行。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:85
 msgid ""
-"``valid`` of a Stream must not depend on ``ready`` in a combinatorial way"
-" and any path between the two must be registered."
+"``valid`` of a Stream must not depend on ``ready`` in a combinatorial way "
+"and any path between the two must be registered."
 msgstr "一个反压流的 ``valid`` 不能以组合逻辑方式和 ``ready`` 连接，并且两者之间的任何路径都必须经过寄存器。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:86
@@ -265,7 +258,7 @@ msgstr "x.isFree"
 
 #: ../../SpinalHDL/Libraries/stream.rst:117
 msgid "Return True when the bus isn't stuck with a transaction (!isStall)"
-msgstr ""
+msgstr "当总线未被事务阻塞时返回 True（!isStall）"
 
 #: ../../SpinalHDL/Libraries/stream.rst:120
 msgid "x.queue(size:Int)"
@@ -449,8 +442,8 @@ msgstr "实用工具"
 
 #: ../../SpinalHDL/Libraries/stream.rst:208
 msgid ""
-"There is many utils that you can use in your design in conjunction with "
-"the Stream bus, this chapter will document them."
+"There is many utils that you can use in your design in conjunction with the "
+"Stream bus, this chapter will document them."
 msgstr "有许多实用工具可以在设计中与反压流总线结合使用，本章将介绍它们。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:211
@@ -459,13 +452,13 @@ msgstr "StreamFifo"
 
 #: ../../SpinalHDL/Libraries/stream.rst:213
 msgid ""
-"On each stream you can call the .queue(size) to get a buffered stream. "
-"But you can also instantiate the FIFO component itself :"
+"On each stream you can call the .queue(size) to get a buffered stream. But "
+"you can also instantiate the FIFO component itself :"
 msgstr "您可以在每个反压流上调用 .queue(size) 来获取一个缓冲反压流。但您也可以实例化 FIFO 组件本身："
 
 #: ../../SpinalHDL/Libraries/stream.rst:227
 msgid "Mandatory parameters:"
-msgstr ""
+msgstr "必选参数："
 
 #: ../../SpinalHDL/Libraries/stream.rst:233
 #: ../../SpinalHDL/Libraries/stream.rst:249
@@ -496,60 +489,62 @@ msgstr "Int"
 
 #: ../../SpinalHDL/Libraries/stream.rst:241
 msgid ""
-"Number of element stored in the fifo, Note that if "
-"``withAsyncRead==false``, then one extra transaction can be stored."
-msgstr ""
+"Number of element stored in the fifo, Note that if ``withAsyncRead==false``,"
+" then one extra transaction can be stored."
+msgstr "fifo 中存储的元素数量。注意，如果 ``withAsyncRead==false``，则可以多存储一个事务。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:243
 msgid "Optional parameters:"
-msgstr ""
+msgstr "可选参数："
 
 #: ../../SpinalHDL/Libraries/stream.rst:250
 msgid "Default"
-msgstr ""
+msgstr "默认值"
 
 #: ../../SpinalHDL/Libraries/stream.rst:252
 msgid "withAsyncRead"
-msgstr ""
+msgstr "withAsyncRead"
 
 #: ../../SpinalHDL/Libraries/stream.rst:253
 #: ../../SpinalHDL/Libraries/stream.rst:256
 #: ../../SpinalHDL/Libraries/stream.rst:259
 #: ../../SpinalHDL/Libraries/stream.rst:262
 msgid "``false``"
-msgstr ""
+msgstr "``false``"
 
 #: ../../SpinalHDL/Libraries/stream.rst:254
 msgid ""
-"Read the memory using asynchronous read port (ex distributed ram). If "
-"false, add 1 cycle latency."
-msgstr ""
+"Read the memory using asynchronous read port (ex distributed ram). If false,"
+" add 1 cycle latency."
+msgstr "使用异步读端口（例如分布式 RAM）读取存储器。如果为 false，则增加 1 个周期的延迟。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:255
 msgid "withBypass"
-msgstr ""
+msgstr "withBypass"
 
 #: ../../SpinalHDL/Libraries/stream.rst:257
 msgid ""
-"Bypass the push port to the pop port when the fifo is empty.If false, add"
-"  1 cycle latency. Only available if ``withAsyncRead == true``."
+"Bypass the push port to the pop port when the fifo is empty.If false, add  1"
+" cycle latency. Only available if ``withAsyncRead == true``."
 msgstr ""
+"当 fifo 为空时，将 push 端口直通到 pop 端口。如果为 false，则增加 1 个周期的延迟。仅在 ``withAsyncRead == "
+"true`` 时可用。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:258
 msgid "forFMax"
-msgstr ""
+msgstr "forFMax"
 
 #: ../../SpinalHDL/Libraries/stream.rst:260
 msgid "Tune the design to get the maximal clock frequency."
-msgstr ""
+msgstr "对设计进行调优以获得最高的时钟频率。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:261
 msgid "useVec"
-msgstr ""
+msgstr "useVec"
 
 #: ../../SpinalHDL/Libraries/stream.rst:263
 msgid "Use an ``Vec`` of register instead of a Mem to store the content"
-msgstr ""
+msgstr "使用由寄存器组成的 ``Vec`` 而非 Mem 来存储内容"
 
 #: ../../SpinalHDL/Libraries/stream.rst:264
 msgid "initPayload"
@@ -557,13 +552,14 @@ msgstr "initPayload"
 
 #: ../../SpinalHDL/Libraries/stream.rst:265
 msgid "``None``"
-msgstr ""
+msgstr "``None``"
 
 #: ../../SpinalHDL/Libraries/stream.rst:266
 msgid ""
 "A ``=> Option[T]`` function that return a value to init the  ``Vec`` "
 "register, only meaningful when ``useVec == true``"
 msgstr ""
+"一个 ``=> Option[T]`` 函数，返回用于初始化 ``Vec`` 寄存器的值，仅在 ``useVec == true`` 时有意义"
 
 #: ../../SpinalHDL/Libraries/stream.rst:272
 #: ../../SpinalHDL/Libraries/stream.rst:334
@@ -621,8 +617,8 @@ msgstr "StreamFifoCC"
 
 #: ../../SpinalHDL/Libraries/stream.rst:292
 msgid ""
-"You can instantiate the dual clock domain version of the fifo the "
-"following way :"
+"You can instantiate the dual clock domain version of the fifo the following "
+"way :"
 msgstr "您可以通过以下方式实例化双时钟域版本的fifo："
 
 #: ../../SpinalHDL/Libraries/stream.rst:313
@@ -664,7 +660,8 @@ msgid "pushOccupancy"
 msgstr "pushOccupancy"
 
 #: ../../SpinalHDL/Libraries/stream.rst:345
-msgid "Indicate the internal memory occupancy (from the push side perspective)"
+msgid ""
+"Indicate the internal memory occupancy (from the push side perspective)"
 msgstr "反映内部存储器占用情况（从压入数据端的角度）"
 
 #: ../../SpinalHDL/Libraries/stream.rst:346
@@ -672,7 +669,8 @@ msgid "popOccupancy"
 msgstr "popOccupancy"
 
 #: ../../SpinalHDL/Libraries/stream.rst:348
-msgid "Indicate the internal memory occupancy  (from the pop side perspective)"
+msgid ""
+"Indicate the internal memory occupancy  (from the pop side perspective)"
 msgstr "反映内部存储器占用情况（从弹出数据端的角度）"
 
 #: ../../SpinalHDL/Libraries/stream.rst:352
@@ -687,8 +685,8 @@ msgstr "基于信号切换来连接跨时钟域的反压流组件。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:355
 msgid ""
-"This way of implementing a cross clock domain bridge is characterized by "
-"a small area usage but also a low bandwidth."
+"This way of implementing a cross clock domain bridge is characterized by a "
+"small area usage but also a low bandwidth."
 msgstr "这种实现跨时钟域桥的方式的特点是占用逻辑区小，但带宽较低。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:381
@@ -709,8 +707,8 @@ msgstr "output"
 
 #: ../../SpinalHDL/Libraries/stream.rst:404
 msgid ""
-"Alternatively you can also use a this shorter syntax which directly "
-"return you the cross clocked stream:"
+"Alternatively you can also use a this shorter syntax which directly return "
+"you the cross clocked stream:"
 msgstr "或者您也可以使用更简短的语句，直接返回跨时钟域的反压流："
 
 #: ../../SpinalHDL/Libraries/stream.rst:418
@@ -719,12 +717,12 @@ msgstr "StreamWidthAdapter（反压流位宽适应器）"
 
 #: ../../SpinalHDL/Libraries/stream.rst:420
 msgid ""
-"This component adapts the width of the input stream to the output stream."
-" When the width of the ``outStream`` payload is greater than the "
-"``inStream``, by combining the payloads of several input transactions "
-"into one; conversely, if the payload width of the ``outStream`` is less "
-"than the ``inStream``, one input transaction will be split into several "
-"output transactions."
+"This component adapts the width of the input stream to the output stream. "
+"When the width of the ``outStream`` payload is greater than the "
+"``inStream``, by combining the payloads of several input transactions into "
+"one; conversely, if the payload width of the ``outStream`` is less than the "
+"``inStream``, one input transaction will be split into several output "
+"transactions."
 msgstr ""
 "该组件使输入反压流的位宽和输出反压流匹配。当 ``outStream`` 的负载的位宽大于 ``inStream`` "
 "时，通过将多个输入传输任务的负载合并为一个；相反，如果 ``outStream`` 的负载位宽小于 ``inStream`` "
@@ -732,14 +730,14 @@ msgstr ""
 
 #: ../../SpinalHDL/Libraries/stream.rst:423
 msgid ""
-"In the best case, the width of the payload of the ``inStream`` should be "
-"an integer multiple of the ``outStream`` as shown below."
+"In the best case, the width of the payload of the ``inStream`` should be an "
+"integer multiple of the ``outStream`` as shown below."
 msgstr "在最好的情况下， ``inStream`` 的负载位宽应该是 ``outStream`` 的整数倍，如下所示。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:431
 msgid ""
-"As in the example above, the two ``inStream`` transactions will be merged"
-" into one ``outStream`` transaction, and the payload of the first input "
+"As in the example above, the two ``inStream`` transactions will be merged "
+"into one ``outStream`` transaction, and the payload of the first input "
 "transaction will be placed on the lower bits of the output payload by "
 "default."
 msgstr ""
@@ -748,23 +746,22 @@ msgstr ""
 
 #: ../../SpinalHDL/Libraries/stream.rst:433
 msgid ""
-"If the expected order of input transaction payload placement is different"
-" from the default setting, here is an example."
+"If the expected order of input transaction payload placement is different "
+"from the default setting, here is an example."
 msgstr "如果输入传输任务负载放置的期望顺序与默认设置不同，请参阅以下示例。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:441
 msgid ""
-"There is also a traditional parameter called ``endianness``, which has "
-"the same effect as ``ORDER``. The value of ``endianness`` is the same as "
+"There is also a traditional parameter called ``endianness``, which has the "
+"same effect as ``ORDER``. The value of ``endianness`` is the same as "
 "``LOWER_FIRST`` of ``order`` when it is ``LITTLE``, and the same as "
 "``HIGHER_FIRST`` when it is ``BIG``. The ``padding`` parameter is an "
-"optional boolean value to determine whether the adapter accepts non-"
-"integer multiples of the input and output payload width."
+"optional boolean value to determine whether the adapter accepts non-integer "
+"multiples of the input and output payload width."
 msgstr ""
 "还有一个称为 ``endianness`` 的传统参数，它与 ``ORDER`` 具有相同的效果。当 ``endianness`` 的值为 "
 "``LITTLE`` 时，它与 ``order`` 的 ``LOWER_FIRST`` 相同；当为 ``BIG`` 时，它与 "
-"``HIGHER_FIRST`` 相同。 ``padding`` "
-"参数是一个可选的布尔逻辑值，它用于确定适应器是否接受输入和输出负载位宽为非整数倍。"
+"``HIGHER_FIRST`` 相同。 ``padding`` 参数是一个可选的布尔逻辑值，它用于确定适应器是否接受输入和输出负载位宽为非整数倍。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:447
 msgid "StreamArbiter"
@@ -818,8 +815,8 @@ msgstr "noLock"
 
 #: ../../SpinalHDL/Libraries/stream.rst:481
 msgid ""
-"The port selection could change every cycle, even if the transaction on "
-"the selected port is not consumed."
+"The port selection could change every cycle, even if the transaction on the "
+"selected port is not consumed."
 msgstr "端口选择可以在每个周期改变，即使被选择的端口的传输没有执行。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:482
@@ -828,8 +825,8 @@ msgstr "transactionLock"
 
 #: ../../SpinalHDL/Libraries/stream.rst:483
 msgid ""
-"The port selection is locked until the transaction on the selected port "
-"is consumed."
+"The port selection is locked until the transaction on the selected port is "
+"consumed."
 msgstr "端口选择被锁定，直到所选端口上的数据传输完成。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:484
@@ -837,15 +834,13 @@ msgid "fragmentLock"
 msgstr "fragmentLock"
 
 #: ../../SpinalHDL/Libraries/stream.rst
-#, fuzzy
 msgid "Could be used to arbitrate Stream[Fragment[T]]."
-msgstr "可用于仲裁 Stream[Flow[T]]。"
+msgstr "可用于仲裁 Stream[Fragment[T]]。"
 
 #: ../../SpinalHDL/Libraries/stream.rst
-#, fuzzy
 msgid ""
-"In this mode, the port selection is locked until the selected port finish"
-" its burst (last=True)."
+"In this mode, the port selection is locked until the selected port finish "
+"its burst (last=True)."
 msgstr "在此模式下，端口选择被锁定，直到所选端口完成突发（last=True）。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:493
@@ -866,8 +861,8 @@ msgstr "StreamJoin"
 
 #: ../../SpinalHDL/Libraries/stream.rst:503
 msgid ""
-"This utility takes multiple input streams and waits until all of them "
-"fire `valid` before letting all of them through by providing `ready`."
+"This utility takes multiple input streams and waits until all of them fire "
+"`valid` before letting all of them through by providing `ready`."
 msgstr "该实用工具接收多个输入反压流并等待所有输入反压流触发 `valid` ，然后再通过提供 `ready` 信号让所有输入流通过。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:512
@@ -879,10 +874,11 @@ msgid ""
 "A StreamFork will clone each incoming data to all its output streams. If "
 "synchronous is true, all output streams will always fire together, which "
 "means that the stream will halt until all output streams are ready. If "
-"synchronous is false, output streams may be ready one at a time, at the "
-"cost of an additional flip-flop (1 bit per output). The input stream will"
-" block until all output streams have processed each item regardlessly."
-msgstr "StreamFork会将每个传入数据克隆到其所有输出流。如果synchronous为true，则所有输出流将始终一起触发，这意味着直到所有输出流准备就绪前该流将都将暂停。如果synchronous为false，那么一次可能只有一个输出流准备就绪，但需要一个额外的触发器（每路输出1位）。无论采用何种模式，输入流都将阻塞，直至所有输出流完成对每个数据项的处理。"
+"synchronous is false, output streams may be ready one at a time, at the cost"
+" of an additional flip-flop (1 bit per output). The input stream will block "
+"until all output streams have processed each item regardlessly."
+msgstr ""
+"StreamFork会将每个传入数据克隆到其所有输出流。如果synchronous为true，则所有输出流将始终一起触发，这意味着直到所有输出流准备就绪前该流将都将暂停。如果synchronous为false，那么一次可能只有一个输出流准备就绪，但需要一个额外的触发器（每路输出1位）。无论采用何种模式，输入流都将阻塞，直至所有输出流完成对每个数据项的处理。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:526
 msgid "or"
@@ -895,23 +891,23 @@ msgstr "StreamMux"
 #: ../../SpinalHDL/Libraries/stream.rst:536
 msgid ""
 "A mux implementation for ``Stream``. It takes a ``select`` signal and "
-"streams in ``inputs``, and returns a ``Stream`` which is connected to one"
-" of the input streams specified by ``select``. ``StreamArbiter`` is a "
-"facility works similar to this but is more powerful."
+"streams in ``inputs``, and returns a ``Stream`` which is connected to one of"
+" the input streams specified by ``select``. ``StreamArbiter`` is a facility "
+"works similar to this but is more powerful."
 msgstr ""
-"``Stream`` 的多路复用器实现。它接受一个 ``select`` 信号和 ``inputs`` 中的反压流，并返回一个 "
-"``Stream`` ，该 ``Stream`` 连接到 ``select`` 指定的其中一个输入流。 ``StreamArbiter`` "
+"``Stream`` 的多路复用器实现。它接受一个 ``select`` 信号和 ``inputs`` 中的反压流，并返回一个 ``Stream`` "
+"，该 ``Stream`` 连接到 ``select`` 指定的其中一个输入流。 ``StreamArbiter`` "
 "是一个与此类似的工具，但功能更强大。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:548
 msgid ""
 "The ``UInt`` type of ``select`` signal could not be changed while output "
 "stream is stalled, or it might break the transaction on the fly. Use "
-"``Stream`` typed ``select`` can generate a stream interface which only "
-"fire and change the routing when it is safe."
+"``Stream`` typed ``select`` can generate a stream interface which only fire "
+"and change the routing when it is safe."
 msgstr ""
-"当输出流暂停时， ``select`` 信号的 ``UInt`` 类型不能更改，否则可能会中断执行中的传输任务。使用 ``Stream`` 类型的"
-" ``select`` 可以生成一个流接口，该接口仅在安全时触发并更改路径。"
+"当输出流暂停时， ``select`` 信号的 ``UInt`` 类型不能更改，否则可能会中断执行中的传输任务。使用 ``Stream`` 类型的 "
+"``select`` 可以生成一个流接口，该接口仅在安全时触发并更改路径。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:553
 msgid "StreamDemux"
@@ -919,10 +915,10 @@ msgstr "StreamDemux"
 
 #: ../../SpinalHDL/Libraries/stream.rst:555
 msgid ""
-"A demux implementation for ``Stream``. It takes a ``input``, a ``select``"
-" and a ``portCount`` and returns a ``Vec(Stream)`` where the output "
-"stream specified by ``select`` is connected to ``input``, the other "
-"output streams are inactive. For safe transaction, refer the notes above."
+"A demux implementation for ``Stream``. It takes a ``input``, a ``select`` "
+"and a ``portCount`` and returns a ``Vec(Stream)`` where the output stream "
+"specified by ``select`` is connected to ``input``, the other output streams "
+"are inactive. For safe transaction, refer the notes above."
 msgstr ""
 "``Stream`` 的解复用实现。它需要一个 ``input`` 、一个 ``select`` 和一个 ``portCount`` 并返回一个 "
 "``Vec(Stream)`` ，其中输出流由 ``select`` 指定并连接到 ``input`` "
@@ -934,8 +930,8 @@ msgstr "StreamDispatcherSequencial"
 
 #: ../../SpinalHDL/Libraries/stream.rst:568
 msgid ""
-"This util take its input stream and routes it to ``outputCount`` stream "
-"in a sequential order."
+"This util take its input stream and routes it to ``outputCount`` stream in a"
+" sequential order."
 msgstr "该工具获取其输入流并将其按顺序连接到 ``outputCount`` 反压流。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:579
@@ -945,9 +941,9 @@ msgstr "StreamTransactionExtender"
 #: ../../SpinalHDL/Libraries/stream.rst:581
 msgid ""
 "This utility will take one input transfer and generate several output "
-"transfers, it provides the facility to repeat the payload value "
-"``count+1`` times into output transfers. The ``count`` is captured and "
-"registered each time inputStream fires for an individual payload."
+"transfers, it provides the facility to repeat the payload value ``count+1`` "
+"times into output transfers. The ``count`` is captured and registered each "
+"time inputStream fires for an individual payload."
 msgstr ""
 "该工具将使用一个输入传输并生成多个输出传输，它提供了将负载值重复 ``count+1`` "
 "次到输出传输的功能。每当为单个负载而触发inputStream时，都会捕获并寄存 ``count`` 。"
@@ -957,12 +953,12 @@ msgid ""
 "This ``extender`` provides several status signals, such as ``working``, "
 "``last``, ``done`` where ``working`` means there is one input transfer "
 "accepted and in-progress, ``last`` indicates the last output transfer is "
-"prepared and waiting to complete, ``done`` become valid represents the "
-"last output transfer is firing and making the current input transaction "
-"process complete and ready to start another transaction."
+"prepared and waiting to complete, ``done`` become valid represents the last "
+"output transfer is firing and making the current input transaction process "
+"complete and ready to start another transaction."
 msgstr ""
-"该 ``extender`` 提供了多种状态信号，例如 ``working`` 、 ``last`` 、``done`` ，其中 "
-"``working`` 表示有一个输入传输已接受并正在进行中， ``last`` 表示最后一个输出传输已就绪并等待完成，``done`` "
+"该 ``extender`` 提供了多种状态信号，例如 ``working`` 、 ``last`` 、``done`` ，其中 ``working``"
+" 表示有一个输入传输已接受并正在进行中， ``last`` 表示最后一个输出传输已就绪并等待完成，``done`` "
 "变为有效表示最后一个输出传输正在触发，标志着当前输入事务处理完成，并可开始新的事务。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:619
@@ -993,8 +989,8 @@ msgstr "StreamMonitor"
 
 #: ../../SpinalHDL/Libraries/stream.rst:633
 msgid ""
-"Used for both master and slave sides, calls function with payload if "
-"Stream fires."
+"Used for both master and slave sides, calls function with payload if Stream "
+"fires."
 msgstr "用于主端和从端，如果Stream触发，则调用带有负载的函数。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:634
@@ -1003,9 +999,9 @@ msgstr "StreamDriver"
 
 #: ../../SpinalHDL/Libraries/stream.rst:635
 msgid ""
-"Testbench master side, drives values by calling function to apply value "
-"(if available). Function must return if value was available. Supports "
-"random delays."
+"Testbench master side, drives values by calling function to apply value (if "
+"available). Function must return if value was available. Supports random "
+"delays."
 msgstr "Testbench中主端通过调用函数来应用值（如果可用）以驱动值。如果值可用，则函数必须返回。支持随机的延迟。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:636
@@ -1013,7 +1009,8 @@ msgid "StreamReadyRandomizer"
 msgstr "StreamReadyRandomizer"
 
 #: ../../SpinalHDL/Libraries/stream.rst:637
-msgid "Randomizes ``ready`` for reception of data, testbench is the slave side."
+msgid ""
+"Randomizes ``ready`` for reception of data, testbench is the slave side."
 msgstr "随机产生 ``ready`` 以接收数据，testbench为从端。"
 
 #: ../../SpinalHDL/Libraries/stream.rst:638
@@ -1025,9 +1022,6 @@ msgid "Often used to compare reference/dut data"
 msgstr "通常用于比较参考/dut数据"
 
 #~ msgid ""
-#~ "Modify the payload of the `x` "
-#~ "stream by the `drive` function, while"
-#~ " preserving the `valid` and `ready` "
-#~ "signals"
+#~ "Modify the payload of the `x` stream by the `drive` function, while "
+#~ "preserving the `valid` and `ready` signals"
 #~ msgstr "修改 `x` 流的有效载荷为 `drive` 函数返回值，同时保留 `valid` 和 `ready` 信号"
-

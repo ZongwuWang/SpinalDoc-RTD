@@ -1,25 +1,17 @@
-
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-"
-"Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-"
-"Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN "
-"<LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23"
-"+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME "
-"<EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-"
-"Type:text/plain; charset=UTF-8\n"
+"Project-Id-Version: SpinalHDLReport-Msgid-Bugs-To:POT-Creation-Date:2023-12-01 11:48+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language:zh_CNLanguage-Team:zh_CN <LL@li.org>Plural-Forms:nplurals=1; plural=0;MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESSPOT-Creation-Date:2023-12-02 00:23+0800PO-Revision-Date:YEAR-MO-DA HO:MI+ZONELast-Translator:FULL NAME <EMAIL@ADDRESS>Language-Team:LANGUAGE <LL@li.org>MIME-Version:1.0Content-Type:text/plain; charset=UTF-8\n"
 "POT-Creation-Date: 2026-04-04 18:50+0000\n"
 "PO-Revision-Date: 2024-03-12 16:01+0000\n"
 "Last-Translator: Readon <xydarcher@qq.com>\n"
+"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects/spinaldoc-rtd/spinalhdllibrariesregif/zh_Hans/>\n"
 "Language: zh_CN\n"
-"Language-Team: Chinese (Simplified) <https://hosted.weblate.org/projects"
-"/spinaldoc-rtd/spinalhdllibrariesregif/zh_Hans/>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Babel 2.18.0\n"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:3
@@ -36,8 +28,7 @@ msgstr "自动寻址、字段分配和冲突检测"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:8
 msgid ""
-"28 Register Access types (Covering the 25 types defined by the UVM "
-"standard)"
+"28 Register Access types (Covering the 25 types defined by the UVM standard)"
 msgstr "28种寄存器访问类型（涵盖UVM标准定义的25种类型）"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:9
@@ -54,7 +45,6 @@ msgid "Automatic address allocation"
 msgstr "自动地址分配"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:39
-#, fuzzy
 msgid "Automatic field allocation"
 msgstr "自动字段分配"
 
@@ -320,7 +310,8 @@ msgid "WO1"
 msgstr "WO1"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:101
-msgid "w: first one after hard reset is as-is, other w have no effects, r: error"
+msgid ""
+"w: first one after hard reset is as-is, other w have no effects, r: error"
 msgstr "w：硬复位后第一个w保持原样，其他w无影响，r：错误"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:102
@@ -489,8 +480,8 @@ msgstr "**案例1：** ``RO`` 用法"
 #: ../../SpinalHDL/Libraries/regIf.rst:143
 msgid ""
 "``RO`` is different from other types. It does not create registers and "
-"requires an external signal to drive it, Attention, please don't forget "
-"to drive it."
+"requires an external signal to drive it, Attention, please don't forget to "
+"drive it."
 msgstr "``RO`` 与其他类型不同。它不创建寄存器，需要外部信号来驱动它，注意，请不要忘记驱动它。"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:175
@@ -499,8 +490,8 @@ msgstr "**案例2：** ``ROV`` 用法"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:177
 msgid ""
-"ASIC design often requires some solidified version information. Unlike "
-"RO, it is not expected to generate wire signals"
+"ASIC design often requires some solidified version information. Unlike RO, "
+"it is not expected to generate wire signals"
 msgstr "ASIC设计常常需要一些固化的版本信息。与 RO 不同，它不会产生有线信号"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:179
@@ -513,21 +504,21 @@ msgstr "新方法："
 
 #: ../../SpinalHDL/Libraries/regIf.rst:194
 msgid ""
-"**CASE3:** ``HSRW/RWHS`` hardware set type In some cases, such registers "
-"are not only configured by software, but also set by hardware signals"
+"**CASE3:** ``HSRW/RWHS`` hardware set type In some cases, such registers are"
+" not only configured by software, but also set by hardware signals"
 msgstr "**案例3:** ``HSRW/RWHS`` 在某些情况下的硬件设置类型，此类寄存器不仅可以由软件配置，还可以由硬件信号设置"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:231
 msgid ""
 "**CASE4:** ``CSTM`` Although SpinalHDL includes 25 register types and 6 "
-"extension types, there are still various demands for private register "
-"types in practical application. Therefore, we reserve CSTM types for "
-"scalability. CSTM is only used to generate software interfaces, and does "
-"not generate actual circuits"
+"extension types, there are still various demands for private register types "
+"in practical application. Therefore, we reserve CSTM types for scalability. "
+"CSTM is only used to generate software interfaces, and does not generate "
+"actual circuits"
 msgstr ""
 "**案例4:** ``CSTM`` "
-"虽然SpinalHDL包含25种寄存器类型和6种扩展类型，但在实际应用中仍然对私有寄存器类型有各种需求。因此，我们保留CSTM类型以实现可扩展性。"
-" CSTM仅用于生成软件接口，不生成实际电路"
+"虽然SpinalHDL包含25种寄存器类型和6种扩展类型，但在实际应用中仍然对私有寄存器类型有各种需求。因此，我们保留CSTM类型以实现可扩展性。 "
+"CSTM仅用于生成软件接口，不生成实际电路"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:246
 msgid "**CASE5:** ``parasiteField``"
@@ -553,8 +544,8 @@ msgstr "**案例6：** ``SpinalEnum``"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:274
 msgid ""
-"When the field type is SpinalEnum, the resetValue specifies the index of "
-"the enum elements."
+"When the field type is SpinalEnum, the resetValue specifies the index of the"
+" enum elements."
 msgstr "当字段类型为 SpinalEnum 时，resetValue 指定枚举元素的索引。"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:286
@@ -687,11 +678,9 @@ msgstr "为level_int合并创建MASK/STATUS"
 #: ../../SpinalHDL/Libraries/regIf.rst:454
 #: ../../SpinalHDL/Libraries/regIf.rst:456
 msgid ""
-"``InterruptFactoryAt(addrOffset: Int, regNamePre: String, triggers: "
-"Bool*)``"
+"``InterruptFactoryAt(addrOffset: Int, regNamePre: String, triggers: Bool*)``"
 msgstr ""
-"``InterruptFactoryAt(addrOffset: Int, regNamePre: String, triggers: "
-"Bool*)``"
+"``InterruptFactoryAt(addrOffset: Int, regNamePre: String, triggers: Bool*)``"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:454
 msgid "create RAW/FORCE/MASK/STATUS for pulse event at addrOffset"
@@ -699,11 +688,11 @@ msgstr "在addrOffset处为脉冲事件创建RAW/FORCE/MASK/STATUS"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:455
 msgid ""
-"``InterruptFactoryNoForceAt(addrOffset: Int, regNamePre: String, "
-"triggers: Bool*)``"
+"``InterruptFactoryNoForceAt(addrOffset: Int, regNamePre: String, triggers: "
+"Bool*)``"
 msgstr ""
-"``InterruptFactoryNoForceAt(addrOffset: Int, regNamePre: String, "
-"triggers: Bool*)``"
+"``InterruptFactoryNoForceAt(addrOffset: Int, regNamePre: String, triggers: "
+"Bool*)``"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:455
 msgid "create RAW/MASK/STATUS for pulse event at addrOffset"
@@ -727,11 +716,11 @@ msgstr "在addrOffset处为脉冲事件创建RAW/FORCE/MASK(SET/CLR)/STATUS"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:458
 msgid ""
-"``interruptLevel_W1SCmask_FactoryAt(addrOffset: BigInt, regNamePre: "
-"String, levels: Bool*)``"
+"``interruptLevel_W1SCmask_FactoryAt(addrOffset: BigInt, regNamePre: String, "
+"levels: Bool*)``"
 msgstr ""
-"``interruptLevel_W1SCmask_FactoryAt(addrOffset: BigInt, regNamePre: "
-"String, levels: Bool*)``"
+"``interruptLevel_W1SCmask_FactoryAt(addrOffset: BigInt, regNamePre: String, "
+"levels: Bool*)``"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:458
 msgid "create RAW/FORCE/MASK(SET/CLR)/STATUS for level event at addrOffset"
@@ -747,9 +736,9 @@ msgstr "默认读取值"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:496
 msgid ""
-"When the software reads a reserved address, the current policy is to "
-"return normally, readerror=0. In order to facilitate software debugging, "
-"the read back value can be configured, which is 0 by default"
+"When the software reads a reserved address, the current policy is to return "
+"normally, readerror=0. In order to facilitate software debugging, the read "
+"back value can be configured, which is 0 by default"
 msgstr "当软件读取保留地址时，当前的策略是正常返回，readerror=0。为了方便软件调试，可以配置回读值，默认为0"
 
 #: ../../SpinalHDL/Libraries/regIf.rst:514
@@ -773,24 +762,19 @@ msgstr "BusIfVisitor 给予访问 BusIf.RegInsts 的权限来执行您想要的�
 #~ msgstr "中断设计规范"
 
 #~ msgid ""
-#~ "val M_REG1  = busif.newReg(doc=\"REG1\") val"
-#~ " r1fd0 = M_REG1.field(Bits(16 bits), RW,"
-#~ " doc=\"fields 1\") val r1fd2 = "
-#~ "M_REG1.field(Bits(18 bits), RW, doc=\"fields "
-#~ "1\")"
+#~ "val M_REG1  = busif.newReg(doc=\"REG1\") val r1fd0 = M_REG1.field(Bits(16 "
+#~ "bits), RW, doc=\"fields 1\") val r1fd2 = M_REG1.field(Bits(18 bits), RW, "
+#~ "doc=\"fields 1\")"
 #~ msgstr ""
 
 #~ msgid "..."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "cause Exception val M_REG1  = "
-#~ "busif.newReg(doc=\"REG1\") val r1fd0 = "
-#~ "M_REG1.field(Bits(16 bits), RW, doc=\"fields "
-#~ "1\") val r1fd2 = M_REG1.fieldAt(pos=10, "
-#~ "Bits(2 bits), RW, doc=\"fields 1\")"
+#~ "cause Exception val M_REG1  = busif.newReg(doc=\"REG1\") val r1fd0 = "
+#~ "M_REG1.field(Bits(16 bits), RW, doc=\"fields 1\") val r1fd2 = "
+#~ "M_REG1.fieldAt(pos=10, Bits(2 bits), RW, doc=\"fields 1\")"
 #~ msgstr ""
 
 #~ msgid "cause Exception"
 #~ msgstr ""
-
