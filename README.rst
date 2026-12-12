@@ -16,6 +16,21 @@ You can also find the API documentation on
 `spinalhdl.github.io/SpinalHDL <https://spinalhdl.github.io/SpinalHDL/dev/spinal/index.html>`_.
 
 
+Runnable chapter examples
+=========================
+
+The `chapter examples <chapter-examples/README.md>`_ follow the 16 top-level
+chapters. Each standalone sbt project includes a hardware design, a self-checking
+Verilator simulation and a Chinese README. For example, with JDK 17, sbt,
+Verilator, Make and a C++ compiler available, run:
+
+.. code:: sh
+
+   cd chapter-examples/02-introduction
+   sbt run test
+
+The original ``examples/`` sources are still used by the documentation.
+
 How to build this documentation
 ===============================
 

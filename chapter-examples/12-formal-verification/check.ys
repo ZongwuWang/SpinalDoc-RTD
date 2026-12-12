@@ -1,0 +1,5 @@
+read_verilog -formal -sv hw/gen/LimitedCounter.sv
+prep -top LimitedCounter
+async2sync
+chformal -lower
+sat -seq 15 -set-assumes -prove-asserts -verify -show-inputs -show-outputs

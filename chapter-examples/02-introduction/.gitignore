@@ -1,0 +1,13 @@
+target/
+project/project/
+.bsp/
+.metals/
+.idea/
+hw/gen/
+simWorkspace/
+simTmp/
+tmp/
+formalWorkspace/
+*.log
+*.vcd
+.DS_Store
